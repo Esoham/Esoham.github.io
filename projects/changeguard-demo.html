@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>ChangeGuard | Inventory Reconciliation Demo</title>
+<link rel="stylesheet" href="assets/changeguard-demo.css" integrity="sha384-mkQW23zJsWJAbMAzAw5/oQafTwVZyf61RJ6J21v6bQKRCtr7Z9zrlGD1TWfzqVM9">
+<script defer src="assets/changeguard-demo.js" integrity="sha384-BRP0HxPtK2LItYvrE5FLebpXNXFKBxNFVh/id63rS7puHgadhRtEqKs5op8xRNV2"></script></head>
+<body><main>
+<nav aria-label="Breadcrumb"><a href="changeguard.html#inventory-dashboard">← ChangeGuard case study</a><span>FICTIONAL DATA</span></nav>
+<header><p class="eyebrow">CHANGEGUARD MFG / INTERACTIVE DEMO</p>
+<h1>Inventory reconciliation</h1><p>Compare ERP quantities with physical cycle counts by part, revision, and bin. See what needs a recount before anyone adjusts inventory.</p></header>
+<section class="guide" aria-label="Demo walkthrough"><div><strong>Try an example</strong><p>Compare a confirmed zero count with a bin that hasn’t been counted.</p></div><div class="examples"><button type="button" data-example="zero" disabled>Show confirmed zero</button><button type="button" data-example="missing" disabled>Show missing count</button></div></section>
+<section aria-label="Totals for the full demo" class="totals">
+<div><strong id="metric-rows">13</strong><span>Stock records</span></div><div><strong id="metric-review">8</strong><span>Need review</span></div><div><strong id="metric-short">17</strong><span>Confirmed units short</span></div><div><strong id="metric-pair">11</strong><span>Paired counts</span></div>
+</section>
+<section class="panel" aria-labelledby="records-heading">
+<div class="panel-head"><div><h2 id="records-heading">Reconciliation records</h2><p>Variance is physical count minus ERP quantity. A missing count is never treated as zero.</p></div><button type="button" id="export" disabled>Download filtered CSV</button></div>
+<div class="controls">
+<label for="search">Part or bin<input id="search" type="search" maxlength="60" placeholder="e.g. P-1200" autocomplete="off" disabled></label>
+<label for="status">Status<select id="status" disabled><option value="">All statuses</option></select></label>
+<label for="location">Bin<select id="location" disabled><option value="">All bins</option></select></label>
+<button type="button" class="secondary" id="reset" disabled>Reset filters</button>
+</div>
+<p id="result" role="status" aria-live="polite">Loading sample records…</p>
+<noscript><p>Enable JavaScript to try the filters, or <a href="changeguard.html#inventory-dashboard">view the dashboard screenshot</a>.</p></noscript>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable inventory records">
+<table><thead><tr><th scope="col">Part / Rev</th><th scope="col">Bin</th><th scope="col">ERP</th><th scope="col">Physical</th><th scope="col">Variance</th><th scope="col">Status</th><th scope="col">Suggested next step</th></tr></thead><tbody id="rows"></tbody></table>
+</div></section>
+<footer>Northstar MFG is fictional. This browser-only demo has no uploads, accounts, or ERP connection.</footer>
+</main></body></html>
