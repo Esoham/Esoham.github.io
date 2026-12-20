@@ -38,7 +38,7 @@ h1 span{color:var(--teal)}.lead{font-size:1.12rem;color:var(--muted);line-height
 .section{padding:70px 0;border-top:1px solid var(--line)}.section-heading{max-width:775px;margin-bottom:29px}
 h2{font-size:clamp(1.8rem,3.4vw,2.55rem);letter-spacing:-.04em;line-height:1.2;margin:8px 0 13px}
 .section-heading p,.subcopy{color:var(--muted)}
-.tracks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.track{display:flex;flex-direction:column;background:white;border:1px solid var(--line);border-radius:15px;padding:25px}.track h3{font-size:1.24rem}.track p{flex:1;color:var(--muted);font-size:.95rem}.track a{font-weight:750}.proof{margin-top:16px;padding:14px 17px;border-left:4px solid var(--teal);background:#e8f5f1;border-radius:6px;color:#254851}.featured{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.track{display:flex;flex-direction:column;background:white;border:1px solid var(--line);border-radius:15px;padding:25px}.track h3{font-size:1.24rem}.track p{flex:1;color:var(--muted);font-size:.95rem}.track a{font-weight:750}.proof{margin-top:16px;padding:14px 17px;border-left:4px solid var(--teal);background:#e8f5f1;border-radius:6px;color:#254851}.featured{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .feature{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .visual{min-height:194px;background:linear-gradient(120deg,#d5e9e5,#e5edf3);display:grid;place-items:center;overflow:hidden}
 .visual img{display:block;width:100%;max-height:290px;object-fit:cover}
@@ -78,16 +78,17 @@ footer .foot{display:flex;justify-content:space-between;align-items:center;flex-
 <main id="main">
 <section class="hero"><div class="container hero-grid">
 <div>
-<div class="eyebrow">Software QA / Manufacturing ERP / Business Systems</div>
+<div class="eyebrow">Application Support / Software QA / ERP Systems</div>
 <h1>Making complex workflows <span>clearer, testable, and reliable.</span></h1>
-<p class="lead">I’m Esoham Abalo, an Atlanta-based operations and technology professional. My background combines software QA testing at Pitney Bowes with Infor ERP and inventory validation at Low Temp Industries. I turn workflow problems into documented requirements, tested prototypes and traceable decisions.</p>
+<p class="lead">I’m Esoham Abalo, an Atlanta-based Information Systems graduate with experience in enterprise application support, software QA, and ERP data validation. At Low Temp Industries I investigate Infor ERP transaction and job-order discrepancies; at Pitney Bowes I supported software testing and defect resolution. My independent projects show how I test workflows, validate data, and build traceable system controls.</p>
 <div class="actions"><a class="button primary" href="#career-tracks">See evidence by role ↘</a><a class="button secondary" href="qa.html">QA testing ↗</a><a class="button secondary" href="projects/meridian-erp.html">ERP case study ↗</a><a class="button secondary" href="resume.html">Resume ↗</a></div><p class="proof"><strong>Professional work:</strong> Infor ERP reconciliation, cross-team issue resolution and software testing. <strong>Independent projects:</strong> QA automation, manufacturing ERP, product workflows and applied AI.</p>
 </div>
 <aside class="quick" aria-label="Choose a portfolio review path">
 <h2>Recruiter quick review</h2>
 <p>Select the work that best matches the position.</p>
 <a href="qa.html">Software QA: test cases, regression &amp; automation ↗</a>
-<a href="projects/meridian-erp.html">ERP &amp; business systems: end-to-end workflow ↗</a>
+<a href="projects/meridian-erp.html">Application support &amp; data integrity: ERP controls ↗</a>
+<a href="projects/changeguard.html#inventory-dashboard">SQL data validation: reconciliation &amp; exception reporting ↗</a>
 <a href="projects/merchantflow/">Product &amp; project delivery: interactive demo ↗</a>
 <a href="projects/changeguard.html">AI workflows: evidence &amp; review gates ↗</a>
 <a href="resume.html">Professional experience &amp; printable resume ↗</a>
@@ -98,12 +99,13 @@ footer .foot{display:flex;justify-content:space-between;align-items:center;flex-
 <div class="tracks">
 <article class="track"><div class="label">Software testing &amp; quality</div><h3>QA Analyst / Junior QA Engineer</h3><p>Functional, regression and UAT experience from Pitney Bowes, supported by independent Playwright, Selenium and pytest suites, API checks and documented test strategy.</p><a href="qa.html">Inspect QA work &amp; test evidence ↗</a></article>
 <article class="track"><div class="label">Enterprise systems &amp; data quality</div><h3>ERP / Business Systems Analyst</h3><p>Infor ERP job-order and material reconciliations in manufacturing, plus an independently built FastAPI/SQLite ERP workflow with audit trails and quality gates.</p><a href="projects/meridian-erp.html">Review Meridian ERP case study ↗</a></article>
+<article class="track"><div class="label">Application support &amp; data validation</div><h3>Application Support / Systems Analyst</h3><p>Technical troubleshooting, incident and defect documentation, SQL-based validation, API checks, and exception reconciliation. Independent projects demonstrate read-only data checks, audit history, and human-reviewed quality gates.</p><a href="projects/changeguard.html#inventory-dashboard">Inspect SQL reconciliation &amp; evidence ↗</a></article>
 <article class="track"><div class="label">Project &amp; product operations</div><h3>Project Coordinator / Product Operations</h3><p>Cross-team issue coordination, requirements thinking, Agile artifacts, prioritized backlogs, acceptance criteria and a tested fulfillment-triage prototype.</p><a href="https://github.com/Esoham/merchantflow/blob/main/docs/PRD.md">Read MerchantFlow requirements ↗</a></article>
 </div><p class="small-note">Role titles describe work areas this portfolio supports, not claimed past job titles or professional certifications.</p>
 </div></section>
 <section id="projects" class="section"><div class="container">
 <div class="section-heading"><div class="eyebrow">02 / Selected work</div><h2>From testing a workflow to building the system behind it.</h2>
-<p>Three featured projects across QA, AI-output evaluation and manufacturing systems. Each links to inspectable implementation and honest scope notes.</p></div>
+<p>Featured projects across software QA, AI evaluation, enterprise systems, and cross-system validation. Each links to source code, test evidence, and documented limitations.</p></div>
 <div class="featured">
 <article class="feature">
 <div class="visual text-visual"><strong>CommerceQA</strong><small>UI + API regression / documented defects / CI evidence</small></div>
@@ -125,6 +127,13 @@ footer .foot{display:flex;justify-content:space-between;align-items:center;flex-
 <p>Independent FastAPI/SQLite manufacturing application exploring supplier purchasing, inventory, BOM revisions, work orders, quality holds and audit traceability with fictional records and regression cases.</p>
 <div class="tags"><span>FastAPI</span><span>SQLite</span><span>Manufacturing</span><span>QA controls</span></div>
 <div class="cardlinks"><a href="projects/meridian-erp.html">ERP case study ↗</a><a href="https://github.com/Esoham/Meridian-ERP">Source &amp; tests ↗</a></div>
+</div></article>
+<article class="feature">
+<div class="visual text-visual"><strong>ChangeGuard MFG</strong><small>Evidence reconciliation / quality checks / human review</small></div>
+<div class="feature-body"><div class="label">Applied AI · Data integrity</div><h3>ChangeGuard MFG &amp; Inventory Reconciliation</h3>
+<p>Independent five-agent workflow that reconciles ERP and quality evidence across synthetic systems, evaluated on 12 fictional cases with a human approval gate. A separate Python and DuckDB SQL dashboard validates CSV keys, detects missing counts and mismatches, and exports exception lists.</p>
+<div class="tags"><span>Python</span><span>DuckDB SQL</span><span>AI agents</span><span>Validation</span></div>
+<div class="cardlinks"><a href="projects/changeguard.html">Case study ↗</a><a href="projects/changeguard.html#inventory-dashboard">SQL dashboard ↗</a><a href="https://github.com/Esoham/ChangeGuard_MFG_SUBMIT_READY_FLAT-">Source &amp; tests ↗</a></div>
 </div></article>
 </div></div></section>
 <section class="section" id="more"><div class="container">
@@ -153,11 +162,11 @@ footer .foot{display:flex;justify-content:space-between;align-items:center;flex-
 <section id="about" class="section"><div class="container">
 <div class="section-heading"><div class="eyebrow">05 / Background</div><h2>Operational context meets technical execution.</h2></div>
 <div class="about">
-<div class="panel"><h3>Professional experience</h3><p>At Low Temp Industries, I support manufacturing inventory and Infor ERP workflows, analyze material and job-order discrepancies, and coordinate with production, engineering, receiving, and purchasing. My earlier QA work at Pitney Bowes involved software testing, defect tracking, and validation.</p></div>
-<div class="panel"><h3>Technical foundation</h3><p>Georgia State University: Bachelor of Interdisciplinary Studies with an Information Systems concentration; Associate of Science in Computer Science from Perimeter College. My projects use Python, JavaScript, SQL, C#, React, Node.js, testing tools, and defensive security lab workflows. I also built dashboards with Tableau in an Information Systems course at Georgia State (coursework exposure).</p></div>
+<div class="panel"><h3>Professional experience</h3><p>At Low Temp Industries, I maintain manufacturing job orders in Infor ERP, verify item and job references, reconcile material issues and receipts, analyze Job Material Transactions and Unposted Job Transactions reports, and coordinate corrective actions with engineering, production, receiving, and purchasing. My earlier QA work at Pitney Bowes involved web and mobile testing, Jira and TestRail defect tracking, API validation, and retesting fixes.</p></div>
+<div class="panel"><h3>Technical foundation</h3><p>Georgia State University: Bachelor of Interdisciplinary Studies with an Information Systems concentration; Associate of Science in Computer Science from Perimeter College. My projects use Python, JavaScript, SQL, C#, React, Node.js, testing tools, and defensive security lab workflows. I also work with Microsoft Excel, Word, PowerPoint, Teams, SharePoint, SAP/SAP EWM, and Infor ERP. I also built dashboards with Tableau in an Information Systems course at Georgia State (coursework exposure).</p></div>
 <div class="panel" style="margin-top:22px"><h3>Explore the professional resume</h3><p>A recruiter-friendly overview of professional experience, technical tools, and selected projects. <a href="resume.html">Open resume and print to PDF ↗</a></p></div>
 </div></section>
-<section id="contact" class="section"><div class="container"><div class="section-heading"><div class="eyebrow">06 / Connect</div><h2>Want to discuss a role or project?</h2><p>For hiring conversations, technical collaboration, or questions about the work shown here, email me directly or inspect the project repositories.</p></div><div class="actions"><a class="button primary" href="mailto:Esoham@yahoo.com?subject=Portfolio%20inquiry">Email Esoham ↗</a><a class="button secondary" href="resume.html">View resume ↗</a><a class="button secondary" href="https://github.com/Esoham">GitHub ↗</a></div><p class="small-note">Contact: <a href="mailto:Esoham@yahoo.com">Esoham@yahoo.com</a> · Atlanta, GA</p></div></section>
+<section id="contact" class="section"><div class="container"><div class="section-heading"><div class="eyebrow">06 / Connect</div><h2>Want to discuss a role or project?</h2><p>For hiring conversations, technical collaboration, or questions about the work shown here, email me directly or inspect the project repositories.</p></div><div class="actions"><a class="button primary" href="mailto:esoohamabalo@gmail.com?subject=Portfolio%20inquiry">Email Esoham ↗</a><a class="button secondary" href="resume.html">View resume ↗</a><a class="button secondary" href="https://github.com/Esoham">GitHub ↗</a></div><p class="small-note">Contact: <a href="mailto:esoohamabalo@gmail.com">esoohamabalo@gmail.com</a> · Atlanta, GA</p></div></section>
 </main>
 <footer><div class="container foot"><div><strong>Esoham Abalo</strong><div>Software QA · ERP · Business Systems</div></div><div><a href="https://github.com/Esoham">GitHub</a> · <a href="#projects">Projects</a> · <a href="resume.html">Resume</a> · <a href="#contact">Contact</a></div><div>© 2026 · Independent portfolio</div></div></footer>
 </body></html>

@@ -2,7 +2,7 @@
 
 **Live site:** https://esoham.github.io/  
 **Printable resume:** https://esoham.github.io/resume.html  
-**Contact:** Esoham@yahoo.com  
+**Contact:** esoohamabalo@gmail.com  
 **GitHub profile:** https://github.com/Esoham
 
 A responsive, dependency-free portfolio website designed to help recruiters and technical reviewers quickly navigate **software QA, Infor ERP / manufacturing systems, project delivery, product operations, applied AI, and security labs**.
@@ -10,7 +10,7 @@ A responsive, dependency-free portfolio website designed to help recruiters and 
 ## Recruiter review paths
 
 1. **[Software QA](qa.html)** — professional testing background, CommerceQA / FarmFresh browser and API tests, Playwright exercise, test strategy, verification evidence, and a transparent risk matrix.
-2. **[Manufacturing ERP / business systems](projects/meridian-erp.html)** — an end-to-end independent manufacturing workflow, material reconciliation context, revision-controlled BOMs, work orders, quality holds, audit trail and test links.
+2. **[Application support / manufacturing ERP](projects/meridian-erp.html)** — an end-to-end independent manufacturing workflow, material reconciliation, revision-controlled BOMs, work orders, quality holds, audit trail and test links. The [SQL reconciliation dashboard](projects/changeguard.html#inventory-dashboard) demonstrates read-only data validation and exception reporting.
 3. **[Project & product operations](https://github.com/Esoham/merchantflow/blob/main/docs/PRD.md)** — MerchantFlow product requirements, prioritization, acceptance criteria, roadmap, interactive prototype, and implementation details.
 4. **[Applied AI](projects/changeguard.html)** — human-reviewed change impact checking, evaluation examples and declared limitations.
 5. **[Printable resume](resume.html)** — current employment at Low Temp Industries, previous software QA experience at Pitney Bowes, tools, education and selected independent projects.
